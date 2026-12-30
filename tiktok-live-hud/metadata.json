@@ -1,0 +1,6 @@
+{
+  "name": "TikTok Live HUD",
+  "description": "Floating overlay and live stream HUD for TikTok Live with like tracking, mute control, and gift sound alerts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
